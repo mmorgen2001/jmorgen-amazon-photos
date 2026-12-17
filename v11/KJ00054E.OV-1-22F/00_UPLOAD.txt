@@ -1,0 +1,146 @@
+JMORGEN A+ v11.3 — UPLOAD INSTRUCTIONS (no editing needed)
+Listing: KJ00054E.OV-1-22F    ASIN: NOT IN SCOPE FILE    Category: Earrings / studs
+Catalog status in source file: NEW (pre-Monday Dec 7, 2026 report — confirm live on the fresh export)
+
+BEFORE YOU START
+- Upload only after the fresh Seller Central All Listings export
+  confirms this listing is live. (This set was built from the
+  pre-Monday Dec 7, 2026 catalog report.)
+- A+ publishes only from the Brand Registry account.
+- Every image is finished. Do not crop, resize, or edit any file.
+- In every module, leave the Headline and Body text fields EMPTY
+  (the words are already in the image) unless the module
+  requires text — then paste the Headline text given below.
+  Paste the Alt text exactly as written.
+- FOR ELI TO CONFIRM (not customer copy, do not put on a panel):
+  if seller identity is ever needed in Q&A, proposed generic
+  wording is "sold by an authorized JMORGEN partner" — confirm
+  wording and policy before using it anywhere customer-facing.
+- Notes on this listing:
+  * gift box bottom-crop on _01
+  * panel 06 uses this exact piece (no category + metal-colour matched model shot exists)
+
+BASIC A+ — upload these 5 modules, in this order:
+  (The Basic five: the piece, the proof tiles, why
+   JMORGEN, the numbers, family and presentation. File
+   numbers are panel names, not upload order — follow the
+   module order below.)
+
+Module 1 — Standard Image Header With Text (970x600) — the piece
+  Image:    01_header_970x600.jpg
+  Headline text (only if required): Lab-grown diamond jewelry, chosen by jewelers
+  Alt text: JMORGEN 1 ct oval lab-grown diamond studs in solid 14K yellow gold
+
+Module 2 — Standard Four Image & Text (4 images, 220x220, left to right) — proof tiles
+  Image:    02_tile1_lab_grown_diamond_220x220.jpg
+  Headline text (only if required): Lab-grown diamonds
+  Alt text: Detail of JMORGEN lab-grown diamonds, grown not mined
+  Image:    03_tile2_igi_graded_220x220.jpg
+  Headline text (only if required): Graded by IGI
+  Alt text: IGI grading information for the finished JMORGEN piece
+  Image:    04_tile3_solid_14k_gold_220x220.jpg
+  Headline text (only if required): Solid 14K gold
+  Alt text: Detail of the piece; solid 14K gold, not plated or filled
+  Image:    05_tile4_backs_220x220.jpg
+  Headline text (only if required): Detail view
+  Alt text: Detail of the piece; Push Back backs named on the listing, sold as a pair
+
+Module 3 — Standard Image Header With Text (970x600) — why JMORGEN
+  Image:    09_why_jmorgen_970x600.jpg
+  Headline text (only if required): Why buy from JMORGEN?
+  Alt text: Why buy from JMORGEN? A family jewelry house, chosen by working jewelers
+
+Module 4 — Standard Image & Light Text Overlay (970x300) — the numbers
+  Image:    07_spec_970x300.jpg
+  Headline text (only if required): In numbers
+  Alt text: 1 ct total weight, solid 14K yellow gold, IGI graded
+
+Module 5 — Standard Image Header With Text (970x600) — family story + gift presentation
+  Image:    08_family_presentation_970x600.jpg
+  Headline text (only if required): From a family of jewelers
+  Alt text: JMORGEN family of jewelers, 47th Street 65 years, Lakewood since 2000, navy gift box
+
+IF THE ACCOUNT ALLOWS MORE MODULES, add these next, in order:
+
+Module 6 — Standard Image Header With Text (970x600) — worn / this exact piece
+  Image:    06_on_the_ear_970x600.jpg
+  Headline text (only if required): How it wears
+  Alt text: The JMORGEN studs as listed
+
+Module 7 — Standard Image Header With Text (970x600) — comparison
+  Image:    10_comparison_970x600.jpg
+  Headline text (only if required): JMORGEN, side by side
+  Alt text: JMORGEN side by side with typical online jewelry
+
+Module 8 — Standard Image Header With Text (970x600) — gift moment
+  Image:    11_gift_moment_970x600.jpg
+  Headline text (only if required): Ready to give
+  Alt text: JMORGEN gift presentation, navy gift box tied with ribbon
+
+Module 9 — Standard Image Header With Text (970x600) — Q&A
+  Image:    12_qa_general_970x600.jpg
+  Headline text (only if required): Questions, answered plainly
+  Alt text: Questions answered: why JMORGEN, lab-grown diamonds, IGI report
+
+Module 10 — Standard Image Header With Text (970x600) — brand header
+  Image:    13_brand_header_970x600.jpg
+  Headline text (only if required): A family of jewelers
+  Alt text: JMORGEN lab-grown diamond jewelry, chosen by working jewelers
+
+EXTRAS — only if more module slots open, in this order
+(22, the store/family closing panel, always last):
+
+Module 11 — Standard Image & Light Text Overlay (970x300) — guide, graded
+  Image:    14_guide_graded_970x300.jpg
+  Headline text (only if required): Graded by IGI, not by us
+  Alt text: Graded by IGI, one numbered report for the finished piece
+
+Module 12 — Standard Image & Light Text Overlay (970x300) — guide, grown
+  Image:    15_guide_made_970x300.jpg
+  Headline text (only if required): Grown, not mined
+  Alt text: Lab-grown diamonds are grown, not mined
+
+Module 13 — Standard Image Header With Text (970x600) — care
+  Image:    16_care_970x600.jpg
+  Headline text (only if required): Keep it bright
+  Alt text: Caring for JMORGEN lab-grown diamond jewelry — brand imagery
+
+Module 14 — Standard Image Header With Text (970x600) — sizing
+  Image:    17_sizing_studs_970x600.jpg
+  Headline text (only if required): Size and fit
+  Alt text: JMORGEN studs size and fit guide
+
+Module 15 — Standard Image Header With Text (970x600) — what comes with it
+  Image:    18_what_comes_with_it_970x600.jpg
+  Headline text (only if required): Ready to give
+  Alt text: JMORGEN gift box, gift bag and IGI report
+
+Module 16 — Standard Image & Light Text Overlay (970x300) — category Q&A
+  Image:    19_qa_studs_970x300.jpg
+  Headline text (only if required): Studs questions
+  Alt text: JMORGEN studs questions and answers
+
+Module 17 — Standard Image Header With Text (970x600) — occasion
+  Image:    20_occasion_970x600.jpg
+  Headline text (only if required): For the day she will remember
+  Alt text: JMORGEN lab-grown diamond jewelry for a birthday or anniversary — brand imagery
+
+Module 18 — Standard Image Header With Text (970x600) — the collection showcase
+  Image:    21_collection_970x600.jpg
+  Headline text (only if required): Chosen by working jewelers
+  Alt text: The JMORGEN collection: lab-grown diamond tennis bracelets, rings and earrings — brand imagery
+
+Module 19 — Standard Image Header With Text (970x600) — store/family closing panel, upload last
+  Image:    22_store_family_970x600.jpg
+  Headline text (only if required): A real store. A real family.
+  Alt text: The JMORGEN boutique in Lakewood, a real store and a real family
+
+Premium A+ uses different image sizes (1464px) and is not in
+this pack. If A+ Content Manager offers Premium modules, do not
+force these files into them — use the Basic order above.
+
+DO NOT UPLOAD:
+  23_size_studs_300x300.jpg
+      Alternate sizing format — not used on this listing.
+      Panel 17 is the sizing panel for this listing.
+
