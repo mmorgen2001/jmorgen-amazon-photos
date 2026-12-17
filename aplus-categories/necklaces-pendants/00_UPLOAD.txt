@@ -1,0 +1,37 @@
+JMORGEN A+ OPTION E — NECKLACES / PENDANTS (132 active listings)
+Five modules. Upload in order. Brand Story is separate
+(see ../brand-story/) and uses no A+ slot.
+Alt text <=100 chars, paste exactly. Headline/Body empty
+unless required. Do not crop, resize, or edit images.
+Bulk-apply this one project to necklaces-pendants-active.csv (in this folder)
+ASIN list rebuilt Dec 15, 2026 from fresh Seller Central export jmo.xlsx (1,151 Active; HOLD excluded).
+
+Module 1 — Standard Image Header With Text (970x600)
+  Why: 1 Worn hero — desire, this category.
+  Image: 01_worn_hero_970x600.jpg
+  Headline text (only if required): Where eyes land first.
+  Alt text: JMORGEN pendant necklace worn — brand imagery
+
+Module 2 — Standard Image Header With Text (970x600)
+  Why: 2 Comparison — why us, fuller proof chart.
+  Image: 02_comparison_why_us_970x600.jpg
+  Headline text (only if required): Why JMORGEN? Side by side.
+  Alt text: Why JMORGEN: IGI report, metal named exactly, lab-grown diamonds
+
+Module 3 — Standard Image Header With Text (970x600)
+  Why: 3 Q&A — asked often, this category.
+  Image: 03_qa_970x600.jpg
+  Headline text (only if required): Asked often.
+  Alt text: Necklace questions: length, layering, necklines
+
+Module 4 — Standard Image Header With Text (970x600)
+  Why: 4 Ready to give — ribbon-tied box.
+  Image: 04_ready_to_give_970x600.jpg
+  Headline text (only if required): Ready to give.
+  Alt text: JMORGEN navy gift box tied with ribbon — ready to give
+
+Module 5 — Standard Image Header With Text (970x600)
+  Why: 5 Collections — rings, bracelets, necklaces, earrings.
+  Image: 05_collections_970x600.jpg
+  Headline text (only if required): Complete the set.
+  Alt text: JMORGEN rings, bracelets, necklaces and earrings — brand imagery
